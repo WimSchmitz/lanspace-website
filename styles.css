@@ -227,14 +227,11 @@ h3 {
 .contact { border-top: 1px solid var(--line); }
 
 .email {
-  font-size: clamp(1.75rem, 6vw, 4.25rem);
-  font-weight: 700;
-  line-height: 1.1;
-  letter-spacing: -0.02em;
+  font-size: clamp(1.2rem, 2vw, 1.5rem);
+  line-height: 1.4;
   overflow-wrap: anywhere;
 }
-.email a { text-decoration-thickness: 2px; text-underline-offset: 0.14em; }
-.email a:hover { text-decoration-thickness: 4px; }
+.email a { text-underline-offset: 0.14em; }
 
 .channels {
   display: flex;
